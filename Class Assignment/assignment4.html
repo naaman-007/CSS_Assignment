@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4 - Live Character Counter</title>
+</head>
+<body>
+
+    <input type="text" id="message" oninput="countCharacters()" placeholder="Type something">
+    <p id="count">Characters: 0</p>
+
+    <script>
+        function countCharacters() {
+            let message = document.getElementById("message");
+            let count = document.getElementById("count");
+            let length = message.value.length;
+            count.innerHTML = "Characters: " + length;
+            if (length > 40) {
+                count.style.color = "red";
+            } else {
+                count.style.color = "black";
+            }
+        }
+    </script>
+
+</body>
+</html>
