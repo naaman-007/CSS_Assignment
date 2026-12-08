@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 5 - Form Submission Message</title>
+</head>
+<body>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="message"></p>
+
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+            let name = document.getElementById("name");
+            document.getElementById("message").innerHTML = "Thank you for submitting the form!";
+            name.value = "";
+        }
+    </script>
+
+</body>
+</html>
