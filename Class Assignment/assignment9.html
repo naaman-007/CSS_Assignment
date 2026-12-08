@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 9 - Random Quote Generator</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: lightblue;
+        }
+        button {
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Random Quote Generator</h1>
+    <h2 id="quote">Click the button</h2>
+    <p id="author"></p>
+    <button onclick="generateQuote()">New Quote</button>
+
+    <script>
+        let quotes = [
+            "Practice makes perfect.",
+            "Knowledge is power.",
+            "Time is money.",
+            "Honesty is the best policy.",
+            "Actions speak louder than words."
+        ];
+
+        let authors = [
+            "Traditional Proverb",
+            "Francis Bacon (commonly attributed)",
+            "Benjamin Franklin",
+            "Traditional Proverb",
+            "Traditional Proverb"
+        ];
+
+        function generateQuote() {
+            let random = Math.floor(Math.random() * quotes.length);
+            document.getElementById("quote").innerHTML = quotes[random];
+            document.getElementById("author").innerHTML = "- " + authors[random];
+        }
+    </script>
+
+</body>
+</html>
