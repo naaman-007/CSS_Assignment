@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2 - Change Style on Click</title>
+</head>
+<body>
+
+    <h1 id="heading">Hello JavaScript</h1>
+    <button onclick="changeStyle()">Change Style</button>
+
+    <script>
+        function changeStyle() {
+            let h = document.getElementById("heading");
+            h.style.color = "white";
+            h.style.fontSize = "40px";
+            h.style.backgroundColor = "blue";
+        }
+    </script>
+
+</body>
+</html>
