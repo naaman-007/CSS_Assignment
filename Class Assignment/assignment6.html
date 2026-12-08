@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 6 - Keyboard Color Changer</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Press Space to Change Color</h2>
+    <div id="box"></div>
+
+    <script>
+        let colors = ["red", "blue", "green", "yellow", "orange", "pink", "purple"];
+        let previous = -1;
+
+        document.addEventListener("keydown", function(event) {
+            if (event.code == "Space") {
+                event.preventDefault();
+                let random = Math.floor(Math.random() * colors.length);
+                while (random == previous) {
+                    random = Math.floor(Math.random() * colors.length);
+                }
+                document.getElementById("box").style.backgroundColor = colors[random];
+                previous = random;
+            }
+        });
+    </script>
+
+</body>
+</html>
