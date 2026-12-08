@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 8 - Light / Dark Mode Toggle</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: white;
+            color: black;
+        }
+        button {
+            padding: 12px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Light and Dark Mode</h1>
+    <p>Welcome to my website.</p>
+    <button id="btn" onclick="changeMode()">Dark Mode</button>
+
+    <script>
+        let dark = false;
+
+        function changeMode() {
+            let btn = document.getElementById("btn");
+            if (dark == false) {
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+                btn.innerHTML = "Light Mode";
+                dark = true;
+            } else {
+                document.body.style.backgroundColor = "white";
+                document.body.style.color = "black";
+                btn.innerHTML = "Dark Mode";
+                dark = false;
+            }
+        }
+    </script>
+
+</body>
+</html>
