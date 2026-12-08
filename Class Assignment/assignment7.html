@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7 - Counter App</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+        }
+        #number {
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Counter App</h1>
+    <h2 id="number">0</h2>
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+    <button onclick="reset()">Reset</button>
+
+    <script>
+        let count = 0;
+
+        function increase() {
+            count++;
+            update();
+        }
+
+        function decrease() {
+            count--;
+            update();
+        }
+
+        function reset() {
+            count = 0;
+            update();
+        }
+
+        function update() {
+            let number = document.getElementById("number");
+            number.innerHTML = count;
+            if (count > 0) {
+                number.style.color = "green";
+            } else if (count < 0) {
+                number.style.color = "red";
+            } else {
+                number.style.color = "black";
+            }
+        }
+    </script>
+
+</body>
+</html>
