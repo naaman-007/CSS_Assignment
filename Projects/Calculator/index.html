@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassmorphic-Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Background Orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Main Calculator Wrapper -->
+  <main class="calculator-shell">
+    <section class="calculator" id="calculator" aria-label="Calculator">
+      <!-- Top Bar: Brand, History Toggle & Theme Switch -->
+      <header class="calc-header">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-name">Calculator</span>
+        </div>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="historyToggle"
+            aria-label="Toggle calculation history"
+            title="History (H)"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polyline points="12 7 12 12 15.5 14"></polyline>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark and light theme"
+            title="Switch Theme"
+          >
+            <span class="toggle-thumb"></span>
+            <span class="toggle-icon sun" aria-hidden="true">&#9728;</span>
+            <span class="toggle-icon moon" aria-hidden="true">&#9790;</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Display Screen -->
+      <div class="display" role="region" aria-live="polite">
+        <div class="display-expression" id="displayExpression"></div>
+        <div class="display-current" id="displayCurrent">0</div>
+      </div>
+
+      <!-- Keypad Grid -->
+      <div class="keypad" id="keypad">
+        <!-- Row 1 -->
+        <button type="button" class="btn btn-fn" data-action="clear" data-key="Escape">AC</button>
+        <button type="button" class="btn btn-fn" data-action="delete" data-key="Backspace" aria-label="Backspace">&#9003;</button>
+        <button type="button" class="btn btn-fn" data-action="percent" data-key="%">%</button>
+        <button type="button" class="btn btn-op" data-action="operator" data-value="/" data-key="/">&divide;</button>
+
+        <!-- Row 2 -->
+        <button type="button" class="btn btn-num" data-action="number" data-value="7" data-key="7">7</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="8" data-key="8">8</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="9" data-key="9">9</button>
+        <button type="button" class="btn btn-op" data-action="operator" data-value="*" data-key="*">&times;</button>
+
+        <!-- Row 3 -->
+        <button type="button" class="btn btn-num" data-action="number" data-value="4" data-key="4">4</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="5" data-key="5">5</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="6" data-key="6">6</button>
+        <button type="button" class="btn btn-op" data-action="operator" data-value="-" data-key="-">&minus;</button>
+
+        <!-- Row 4 -->
+        <button type="button" class="btn btn-num" data-action="number" data-value="1" data-key="1">1</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="2" data-key="2">2</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="3" data-key="3">3</button>
+        <button type="button" class="btn btn-op" data-action="operator" data-value="+" data-key="+">+</button>
+
+        <!-- Row 5 -->
+        <button type="button" class="btn btn-fn" data-action="sign" data-key="F9">&plusmn;</button>
+        <button type="button" class="btn btn-num" data-action="number" data-value="0" data-key="0">0</button>
+        <button type="button" class="btn btn-num" data-action="decimal" data-key=".">.</button>
+        <button type="button" class="btn btn-eq" data-action="equals" data-key="Enter">=</button>
+      </div>
+
+      <!-- Slide-Out History Panel -->
+      <aside class="history-panel" id="historyPanel" aria-label="Calculation History" aria-hidden="true">
+        <div class="history-header">
+          <h2>History</h2>
+          <div class="history-controls">
+            <button type="button" class="text-btn" id="clearHistoryBtn">Clear All</button>
+            <button type="button" class="icon-btn" id="closeHistoryBtn" aria-label="Close history">&times;</button>
+          </div>
+        </div>
+        <ul class="history-list" id="historyList"></ul>
+        <p class="history-empty" id="historyEmpty">No calculations yet.</p>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
