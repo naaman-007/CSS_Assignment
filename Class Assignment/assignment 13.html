@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div"></div>
+    <button class="bt">click</button>
+    <script>
+        let div =document.getElementsByClassName("div")
+        console.log(div[0])
+
+        let bt=document.getElementsByClassName("bt")
+        console.log(bt[0])
+
+        bt[0].addEventListener("click",function(){
+            div[0].innerHTML="Content Loaded Successfully"
+        })
+    </script>
+</body>
+</html>

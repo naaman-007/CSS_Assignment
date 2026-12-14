@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="h">Waiting...</h1>
+    <button class="bt">click</button>
+    <script>
+        
+    let h=document.getElementsByClassName("h")
+    console.log(h[0])
+
+    let bt=document.getElementsByClassName("bt")
+    console.log(bt[0])
+
+    bt[0].addEventListener("click",function(){
+        h[0].innerHTML="Process completed"
+    })
+    </script>
+</body>
+</html>

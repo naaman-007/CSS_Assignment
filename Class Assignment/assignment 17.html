@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div">RAM RAM</div><br>
+    <button class="btn">click</button>
+    <script>
+        let div=document.getElementsByClassName("div")
+        console.log(div[0])
+        let btn=document.getElementsByClassName("btn")
+        console.log(btn[0])
+        btn[0].addEventListener("click",function(){
+            div[0].style.border="2px solid green"
+            div[0].style.padding="15px"
+        })
+    </script>
+</body>
+</html>

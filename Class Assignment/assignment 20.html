@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body class="b">
+    <button class="btn">Click</button>
+    <script>
+        let b=document.getElementsByClassName("b")
+        console.log(b[0])
+        let btn=document.getElementsByClassName("btn")
+        console.log(btn[0])
+        btn[0].addEventListener("click",function(){
+            b[0].style.backgroundColor="pink"
+        })
+    </script>
+</body>
+</html>

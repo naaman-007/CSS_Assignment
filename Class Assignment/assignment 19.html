@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .p{
+        border: 2px solid;
+        width: 200px;
+        height: 200px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+
+       }
+    </style>
+</head>
+<body>
+    <p class="p">Good Morning</p>
+    <button class="btn">click</button>
+<script>
+    let p=document.getElementsByClassName("p")
+    console.log(p[0])
+    let btn=document.getElementsByClassName("btn")
+    console.log(btn[0])
+
+    btn[0].addEventListener("click",function(){
+        p[0].style.backgroundColor="lightgray"
+        p[0].style.boxShadow="5px 5px 10px black"
+    })
+</script>
+</body>
+</html>
